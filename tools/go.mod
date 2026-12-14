@@ -1,6 +1,6 @@
 module github.com/netboxlabs/terraform-provider-netbox/tools
 
-go 1.25.8
+go 1.27.5
 
 require github.com/hashicorp/terraform-plugin-docs v0.25.0
 
